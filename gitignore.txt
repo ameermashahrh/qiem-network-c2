@@ -1,0 +1,3 @@
+qiem_data.db
+__pycache__/
+.env

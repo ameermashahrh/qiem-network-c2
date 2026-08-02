@@ -1,0 +1,13 @@
+streamlit
+pydeck
+networkx
+pandas
+numpy
+scikit-learn
+plotly
+fpdf
+openpyxl
+pybind11
+maturin
+julia
+websockets
