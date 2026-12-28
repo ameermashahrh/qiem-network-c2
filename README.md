@@ -23,15 +23,7 @@ An AI-powered **Mobile Ad-hoc Network (MANET)** and drone-assisted emergency com
 
 ```bash
 # Clone the repository
-git clone [https://github.com/ameermashahrh/qiem-network-c2.git](https://github.com/ameermashahrh/qiem-network-c2.git)
+git clone https://github.com/ameermashahrh/qiem-network-c2.git
 
 # Navigate to the project directory
 cd qiem-network-c2
-
----
-
-## Author
-**Ameer Mashahreh**
-- **Portfolio:** [ameermashahrh.vercel.app](https://ameermashahrh.vercel.app)
-- **LinkedIn:** [linkedin.com/in/ameer-mashahreh-881896398](https://linkedin.com/in/ameer-mashahreh-881896398)
-- **GitHub:** [@ameermashahrh](https://github.com/ameermashahrh)
